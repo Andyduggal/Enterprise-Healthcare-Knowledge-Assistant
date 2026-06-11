@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local runtime state
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local backups generated during Codex edits
+*.bak_*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Demo media and large local artifacts
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
